@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survival - Chaotica 4.0</title><style>
+:root { --bg: #17151d; --panel: #221f2b; --text: #e8e4f0; --muted: #a59fb5; --accent: #d98cff; --border: #3a3448; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, Segoe UI, sans-serif; }
+header { padding: 14px 20px; border-bottom: 1px solid var(--border); display: flex; gap: 18px; align-items: baseline; flex-wrap: wrap; }
+header a { color: var(--muted); text-decoration: none; } header a:hover { color: var(--accent); }
+header .brand { color: var(--accent); font-weight: 600; font-size: 18px; }
+main { padding: 16px 20px; }
+h1 { font-size: 22px; margin: 4px 0 4px; } .sub { color: var(--muted); margin: 0 0 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 14px; color: var(--text); text-decoration: none; }
+.card:hover { border-color: var(--accent); } .card b { display: block; margin-bottom: 4px; } .card span { color: var(--muted); font-size: 13px; }
+.viewer { overflow: auto; border: 1px solid var(--border); border-radius: 8px; background: #121017; max-height: 82vh; }
+.stage { position: relative; display: inline-block; transform-origin: 0 0; }
+.stage img { display: block; image-rendering: pixelated; }
+.spot { position: absolute; border-radius: 50%; cursor: help; }
+.spot:hover { outline: 2px solid var(--accent); }
+#tip { position: fixed; pointer-events: none; display: none; max-width: 360px; background: #0e0c12f2; border: 1px solid var(--accent);
+       border-radius: 6px; padding: 8px 10px; font-size: 13px; z-index: 10; white-space: pre-line; }
+#tip b { color: var(--accent); }
+.controls { margin: 0 0 10px; display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 13px; }
+.controls button { background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: 5px; padding: 3px 10px; cursor: pointer; }
+</style></head>
+<body><header><span class="brand">Chaotica 4.0</span><a href="../index.html">Overview</a><a href="../arcana/index.html">Arcana tree</a><a href="../quests/index.html">Quests</a><a href="../mods/index.html">Mods</a><a href="../gear/index.html">Gear</a><a href="../mobs/index.html">Mobs</a></header><main><h1>Survival skill tree</h1><p class="sub">105 nodes, 0 starting points. Hearts and instincts in five groups: start with any of the top skills and work your way down. Powered by kills and exploration. You can spend at most 184 of its 263 points: choose wisely.</p>
+<div class="controls"><button data-zoom="fit">Fit</button><button data-zoom="0.8">-</button><button data-zoom="1.25">+</button><span id="z">100%</span>
+<span>Hover a node for details.</span></div>
+<div class="viewer"><div class="stage" style="width:3340px;height:1088px"><img src="survival.png?v=be46ffbaac" width="3340" height="1088" alt="Survival skill tree"><div class="spot" style="left:242.5px;top:194.5px;width:67.0px;height:67.0px" data-tip="&lt;b&gt;Gatherer&lt;/b&gt;
+Harvesting crops and berry bushes and breaking leaves sometimes gives a little extra.
+Cost: 1 point
+(starting node)"></div><div class="spot" style="left:250.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Fast Eater I&lt;/b&gt;
+You eat 20% faster.
+Cost: 1 point"></div><div class="spot" style="left:318.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Fast Eater II&lt;/b&gt;
+You eat 35% faster.
+Cost: 2 points"></div><div class="spot" style="left:386.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Free Meal&lt;/b&gt;
+5% chance that the food you eat is not used up.
+Cost: 5 points"></div><div class="spot" style="left:182.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Picky Eater I&lt;/b&gt;
+You get tired of eating the same food more slowly.
+Cost: 2 points"></div><div class="spot" style="left:114.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Picky Eater II&lt;/b&gt;
+You never get tired of eating the same food.
+Cost: 4 points"></div><div class="spot" style="left:318.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Gourmet I&lt;/b&gt;
+You get tired of eating the same food faster, but food fills you more and sometimes gives you a random small buff.
+Cost: 2 points"></div><div class="spot" style="left:386.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Gourmet II&lt;/b&gt;
+Food fills you even more, and the buff comes more often.
+Cost: 2 points"></div><div class="spot" style="left:250.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 1 point"></div><div class="spot" style="left:250.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Natural Resistance I&lt;/b&gt;
+Poison wears off 25% faster.
+Cost: 2 points"></div><div class="spot" style="left:318.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Natural Resistance II&lt;/b&gt;
+Poison wears off 50% faster.
+Cost: 3 points"></div><div class="spot" style="left:381.0px;top:565.0px;width:62.0px;height:62.0px" data-tip="&lt;b&gt;Poison Heal&lt;/b&gt;
+Poison heals you instead of hurting you.
+Cost: 5 points"></div><div class="spot" style="left:182.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Unnatural Resistance I&lt;/b&gt;
+Wither wears off 25% faster.
+Cost: 3 points"></div><div class="spot" style="left:114.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Unnatural Resistance II&lt;/b&gt;
+Wither wears off 50% faster.
+Cost: 4 points"></div><div class="spot" style="left:250.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Fishingmaster I&lt;/b&gt;
+15% chance to catch an extra fish.
+Cost: 3 points"></div><div class="spot" style="left:318.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Fishingmaster II&lt;/b&gt;
+30% chance to catch an extra fish.
+Cost: 3 points"></div><div class="spot" style="left:386.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Fishingmaster III&lt;/b&gt;
+10% chance for a bonus treasure item.
+Cost: 3 points"></div><div class="spot" style="left:250.0px;top:746.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 2 points"></div><div class="spot" style="left:114.0px;top:834.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Fruits of the Sea&lt;/b&gt;
+Food family (pick one): fish and seafood give you Water Breathing and Dolphin&amp;#x27;s Grace (faster swimming) for a short time.
+Cost: 4 points"></div><div class="spot" style="left:386.0px;top:834.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Sweet Tooth&lt;/b&gt;
+Food family (pick one): sweets (cookies, cake, pies, honey, berries) give you Speed and Haste (faster mining) for a short time.
+Cost: 4 points"></div><div class="spot" style="left:114.0px;top:922.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Carnivore&lt;/b&gt;
+Food family (pick one): meat gives you Strength for a short time.
+Cost: 4 points"></div><div class="spot" style="left:386.0px;top:922.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Greenkeeper&lt;/b&gt;
+Food family (pick one): vegetables, salads and soups give you a little Regeneration.
+Cost: 4 points"></div><div class="spot" style="left:922.5px;top:194.5px;width:67.0px;height:67.0px" data-tip="&lt;b&gt;Trailblazer&lt;/b&gt;
+You walk a bit faster on paths, gravel and road blocks.
+Cost: 1 point
+(starting node)"></div><div class="spot" style="left:930.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Padded Feet I&lt;/b&gt;
+Falls of up to 4 blocks don&amp;#x27;t hurt (normally 3).
+Cost: 1 point"></div><div class="spot" style="left:998.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Padded Feet II&lt;/b&gt;
+Falls of more than 10 blocks deal 20% less damage.
+Cost: 2 points"></div><div class="spot" style="left:1066.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Padded Feet III&lt;/b&gt;
+Falls of up to 5 blocks don&amp;#x27;t hurt.
+Cost: 3 points"></div><div class="spot" style="left:930.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Longer Breath I&lt;/b&gt;
++5 s of air underwater.
+Cost: 1 point"></div><div class="spot" style="left:998.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Longer Breath II&lt;/b&gt;
++10 s of air in total. When stuck inside a wall, you take no damage for the first 4 s.
+Cost: 2 points"></div><div class="spot" style="left:1066.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Longer Breath III&lt;/b&gt;
++20 s of air in total, 8 s inside walls.
+Cost: 3 points"></div><div class="spot" style="left:930.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 1 point"></div><div class="spot" style="left:862.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Sleeper I&lt;/b&gt;
+After sleeping, you get 25% more normal experience for one day (20 minutes).
+Cost: 2 points"></div><div class="spot" style="left:794.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Sleeper II&lt;/b&gt;
+Also 10% more skill tree experience for that day.
+Cost: 3 points"></div><div class="spot" style="left:726.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Well Rested&lt;/b&gt;
+Waking up gives you Regeneration for 30 s.
+Cost: 5 points"></div><div class="spot" style="left:930.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Sturdy Boots I&lt;/b&gt;
+While wearing boots: no damage from berry bushes and campfires.
+Cost: 2 points"></div><div class="spot" style="left:998.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Sturdy Boots II&lt;/b&gt;
+Also no damage from magma blocks and cactus.
+Cost: 2 points"></div><div class="spot" style="left:1066.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Sturdy Boots III&lt;/b&gt;
+Nature spells that root you in place hold you for a shorter time.
+Cost: 3 points"></div><div class="spot" style="left:1134.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Stomp&lt;/b&gt;
+Landing on a mob bounces you off it. Hostile mobs take 2 hearts of damage. Sneak to land without bouncing.
+Cost: 5 points"></div><div class="spot" style="left:862.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Marathon I&lt;/b&gt;
+Walking builds up extra speed, up to 10%. Standing still slowly loses it, getting hit resets it.
+Cost: 3 points"></div><div class="spot" style="left:794.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Marathon II&lt;/b&gt;
+Up to 15% extra speed.
+Cost: 4 points"></div><div class="spot" style="left:930.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Targeting&lt;/b&gt;
+While looking through a spyglass, press sneak to mark the mob you&amp;#x27;re looking at: it glows for 10 s, for everyone.
+Cost: 3 points"></div><div class="spot" style="left:993.0px;top:653.0px;width:62.0px;height:62.0px" data-tip="&lt;b&gt;Biome Adaptation&lt;/b&gt;
+Your body adapts to the biome. Cold: no freezing. Swamp: poison wears off faster. Desert and hot biomes: you get hungry more slowly. Ocean: Dolphin&amp;#x27;s Grace while swimming.
+Cost: 5 points"></div><div class="spot" style="left:930.0px;top:746.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 2 points"></div><div class="spot" style="left:930.0px;top:834.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Virtuoso I&lt;/b&gt;
+Playing a goat horn gives you and players within 8 blocks a random good effect for 30 s. Cooldown 2 min.
+Cost: 3 points"></div><div class="spot" style="left:998.0px;top:834.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Virtuoso II&lt;/b&gt;
+Range 16 blocks, the effect lasts 45 s.
+Cost: 3 points"></div><div class="spot" style="left:1066.0px;top:834.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Virtuoso III&lt;/b&gt;
+Two random effects for 60 s.
+Cost: 3 points"></div><div class="spot" style="left:1602.5px;top:194.5px;width:67.0px;height:67.0px" data-tip="&lt;b&gt;Folk Remedy&lt;/b&gt;
+Drinking milk or honey also gives you a random small good effect.
+Cost: 1 point
+(starting node)"></div><div class="spot" style="left:1610.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;First Aid I&lt;/b&gt;
+Bandages heal 1 heart extra (at most every 30 s; the normal bandage healing always works).
+Cost: 1 point"></div><div class="spot" style="left:1678.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;First Aid II&lt;/b&gt;
+Bandages heal 2 hearts extra.
+Cost: 2 points"></div><div class="spot" style="left:1746.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Antiseptic&lt;/b&gt;
+Bandages also remove one bad effect.
+Cost: 3 points"></div><div class="spot" style="left:1542.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Field Medicine I&lt;/b&gt;
+Using a bandage also treats teammates within 6 blocks like a normal bandage.
+Cost: 3 points"></div><div class="spot" style="left:1474.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Field Medicine II&lt;/b&gt;
+Teammates are treated like with a golden bandage.
+Cost: 4 points"></div><div class="spot" style="left:1610.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Quick Sip I&lt;/b&gt;
+You drink potions and other drinks 25% faster.
+Cost: 1 point"></div><div class="spot" style="left:1678.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Quick Sip II&lt;/b&gt;
+You drink 50% faster.
+Cost: 3 points"></div><div class="spot" style="left:1542.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Alchemist I&lt;/b&gt;
+Good effects of potions you drink last 15% longer.
+Cost: 2 points"></div><div class="spot" style="left:1474.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Alchemist II&lt;/b&gt;
+Good potion effects last 30% longer.
+Cost: 3 points"></div><div class="spot" style="left:1406.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Alchemist III&lt;/b&gt;
+Good potion effects last 45% longer.
+Cost: 4 points"></div><div class="spot" style="left:1610.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 1 point"></div><div class="spot" style="left:1610.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Mushroomancer I&lt;/b&gt;
+Eating mushrooms gives you buffs: red mushrooms Strength, brown mushrooms Resistance.
+Cost: 2 points"></div><div class="spot" style="left:1678.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Mushroomancer II&lt;/b&gt;
+Nether fungi too: crimson gives Fire Resistance, warped teleports you a short distance.
+Cost: 2 points"></div><div class="spot" style="left:1746.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Mushroomancer III&lt;/b&gt;
+Cave mushrooms too: lightcaps give Slow Falling, mushglooms Glowing and Night Vision.
+Cost: 3 points"></div><div class="spot" style="left:1610.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Brewmaster I&lt;/b&gt;
+30% chance that a potion you drink gives you a random extra good effect.
+Cost: 3 points"></div><div class="spot" style="left:1678.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Brewmaster II&lt;/b&gt;
+Potions you throw can also give monsters a random bad effect.
+Cost: 3 points"></div><div class="spot" style="left:1542.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Soul Link I&lt;/b&gt;
+When you heal, your pets heal 20% of it too.
+Cost: 3 points"></div><div class="spot" style="left:1474.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Soul Link II&lt;/b&gt;
+Your pets heal 40% of your healing.
+Cost: 4 points"></div><div class="spot" style="left:1610.0px;top:746.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 2 points"></div><div class="spot" style="left:2282.5px;top:194.5px;width:67.0px;height:67.0px" data-tip="&lt;b&gt;Geologist&lt;/b&gt;
+Iron, gold and copper ores drop experience like coal does (gold the most, copper the least).
+Cost: 1 point
+(starting node)"></div><div class="spot" style="left:2290.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Prospector I&lt;/b&gt;
+Mining stone sometimes gives an iron or gold nugget.
+Cost: 1 point"></div><div class="spot" style="left:2358.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Prospector II&lt;/b&gt;
+Mining stone can also give a gem.
+Cost: 2 points"></div><div class="spot" style="left:2426.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Prospector III&lt;/b&gt;
+Gems are found more often.
+Cost: 3 points"></div><div class="spot" style="left:2290.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Feline Vision I&lt;/b&gt;
+When it suddenly gets dark around you, you get Night Vision for 15 s. Cooldown 5 min.
+Cost: 1 point"></div><div class="spot" style="left:2358.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Feline Vision II&lt;/b&gt;
+Night Vision lasts 20 s, cooldown 4 min.
+Cost: 2 points"></div><div class="spot" style="left:2426.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Feline Vision III&lt;/b&gt;
+Cooldown 3 min.
+Cost: 3 points"></div><div class="spot" style="left:2222.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;High Alert I&lt;/b&gt;
+A chime warns you when a creeper within 12 blocks starts targeting you.
+Cost: 2 points"></div><div class="spot" style="left:2154.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;High Alert II&lt;/b&gt;
+Creepers within 24 blocks. A low tone also warns you when a monster behind you starts targeting you.
+Cost: 4 points"></div><div class="spot" style="left:2290.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 1 point"></div><div class="spot" style="left:2290.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Find Treasure I&lt;/b&gt;
+Chests nobody has opened yet have a 15% chance of extra loot.
+Cost: 2 points"></div><div class="spot" style="left:2358.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Find Treasure II&lt;/b&gt;
+25% chance of extra loot.
+Cost: 2 points"></div><div class="spot" style="left:2426.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Find Treasure III&lt;/b&gt;
+35% chance of extra loot.
+Cost: 3 points"></div><div class="spot" style="left:2290.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Blastmaster I&lt;/b&gt;
+Explosions you cause (TNT and the like) deal 15% more damage to mobs.
+Cost: 3 points"></div><div class="spot" style="left:2358.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Blastmaster II&lt;/b&gt;
+30% more damage, and you take 10% less damage from explosions.
+Cost: 3 points"></div><div class="spot" style="left:2426.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Blastmaster III&lt;/b&gt;
+50% more damage, you take 20% less.
+Cost: 3 points"></div><div class="spot" style="left:2290.0px;top:746.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 2 points"></div><div class="spot" style="left:2962.5px;top:194.5px;width:67.0px;height:67.0px" data-tip="&lt;b&gt;Soul Beacon&lt;/b&gt;
+While you&amp;#x27;re downed and waiting for help, you glow so others can find you through walls. After being revived you get Speed for 10 s.
+Cost: 1 point
+(starting node)"></div><div class="spot" style="left:2970.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Scrapper I&lt;/b&gt;
+When your armor breaks you get Resistance, when a weapon or tool breaks you get Strength (5 s). 25% chance to get some material back.
+Cost: 1 point"></div><div class="spot" style="left:3038.0px;top:306.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Scrapper II&lt;/b&gt;
+8 s, 50% chance.
+Cost: 2 points"></div><div class="spot" style="left:2970.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Fortify I&lt;/b&gt;
+After respawning you get a shield of 2 hearts (extra yellow hearts for 2 min) and Speed for 5 s.
+Cost: 2 points"></div><div class="spot" style="left:3038.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Fortify II&lt;/b&gt;
+Shield of 6 hearts, Speed for 8 s.
+Cost: 2 points"></div><div class="spot" style="left:3106.0px;top:394.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Fortify III&lt;/b&gt;
+Shield of 10 hearts (a full extra row), Speed for 12 s.
+Cost: 3 points"></div><div class="spot" style="left:2902.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Panic Shockwave I&lt;/b&gt;
+When a hit drops you below 30% health, nearby hostile mobs are blasted away from you. Cooldown 120 s.
+Cost: 2 points"></div><div class="spot" style="left:2834.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Panic Shockwave II&lt;/b&gt;
+Bigger blast, cooldown 90 s.
+Cost: 3 points"></div><div class="spot" style="left:2766.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Panic Shockwave III&lt;/b&gt;
+Also deals 2 hearts of damage, cooldown 80 s.
+Cost: 4 points"></div><div class="spot" style="left:3038.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Adrenaline I&lt;/b&gt;
+Below 30% health you attack 10% faster and deal 10% more damage.
+Cost: 2 points"></div><div class="spot" style="left:3106.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Adrenaline II&lt;/b&gt;
+20% faster, 15% more damage.
+Cost: 3 points"></div><div class="spot" style="left:3174.0px;top:482.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Adrenaline III&lt;/b&gt;
+30% faster, 25% more damage.
+Cost: 4 points"></div><div class="spot" style="left:2970.0px;top:570.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 1 point"></div><div class="spot" style="left:2970.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Death Policy&lt;/b&gt;
+When you die, your gear loses only 5% durability instead of 10%.
+Cost: 2 points"></div><div class="spot" style="left:3038.0px;top:658.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Grave Sense&lt;/b&gt;
+When you die, your item grave (Totem of Holding) glows, and its coordinates appear in chat after you respawn.
+Cost: 3 points"></div><div class="spot" style="left:2970.0px;top:746.0px;width:52.0px;height:52.0px" data-tip="&lt;b&gt;Vitality&lt;/b&gt;
++½ Heart.
+Cost: 2 points"></div><div class="spot" style="left:2897.0px;top:829.0px;width:62.0px;height:62.0px" data-tip="&lt;b&gt;Fortune&amp;#x27;s Ward&lt;/b&gt;
+Every hit has a 5% chance to deal only half damage.
+Cost: 6 points"></div><div class="spot" style="left:3033.0px;top:829.0px;width:62.0px;height:62.0px" data-tip="&lt;b&gt;Second Wind&lt;/b&gt;
+Once every 15 minutes, a hit that would kill or down you leaves you at 1 heart instead.
+Cost: 6 points"></div><div class="spot" style="left:240.0px;top:104.0px;width:72.0px;height:72.0px" data-tip="&lt;b&gt;Forager&lt;/b&gt;
+Food, foraging and fishing: more from every harvest, better meals and resistance to poison.
+Cost: 0 points"></div><div class="spot" style="left:920.0px;top:104.0px;width:72.0px;height:72.0px" data-tip="&lt;b&gt;Wayfarer&lt;/b&gt;
+Travel and exploration: move faster, fall and breathe safer, rest well and adapt to any biome.
+Cost: 0 points"></div><div class="spot" style="left:1600.0px;top:104.0px;width:72.0px;height:72.0px" data-tip="&lt;b&gt;Apothecary&lt;/b&gt;
+Healing and potions: better bandages, stronger potions, mushroom buffs and pets that share your healing.
+Cost: 0 points"></div><div class="spot" style="left:2280.0px;top:104.0px;width:72.0px;height:72.0px" data-tip="&lt;b&gt;Spelunker&lt;/b&gt;
+Mining and caves: experience and gems from rock, sharper senses, treasure and explosions.
+Cost: 0 points"></div><div class="spot" style="left:2960.0px;top:104.0px;width:72.0px;height:72.0px" data-tip="&lt;b&gt;Last Resort&lt;/b&gt;
+Surviving the worst: help when your gear breaks, when your health is low, when you&amp;#x27;re downed and after you die.
+Cost: 0 points"></div></div></div>
+<div id="tip"></div><script>
+const tip = document.getElementById('tip');
+document.querySelectorAll('.spot').forEach(s => {
+  s.addEventListener('mousemove', e => {
+    tip.innerHTML = s.dataset.tip; tip.style.display = 'block';
+    const x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8);
+    const y = Math.min(e.clientY + 14, window.innerHeight - tip.offsetHeight - 8);
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  });
+  s.addEventListener('mouseleave', () => tip.style.display = 'none');
+});
+let zoom = 1;
+const stage = document.querySelector('.stage');
+function setZoom(z) { zoom = Math.max(0.25, Math.min(3, z)); stage.style.transform = `scale(${zoom})`;
+  stage.parentElement.style.setProperty('--z', zoom); document.getElementById('z').textContent = Math.round(zoom * 100) + '%'; }
+document.querySelectorAll('[data-zoom]').forEach(b => b.onclick = () => setZoom(b.dataset.zoom === 'fit'
+  ? stage.parentElement.clientWidth / stage.offsetWidth : zoom * parseFloat(b.dataset.zoom)));
+</script></main></body></html>
